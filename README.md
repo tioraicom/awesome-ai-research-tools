@@ -75,6 +75,7 @@ Multi-step agents that browse for a while and return a sourced report.
 - **[Grok](https://grok.com/)** — DeepSearch mode works through web and social sources before writing its answer. `Freemium` `Web` `iOS` `Android` `API`
 - **[Kimi](https://www.kimi.com/)** — Long-context assistant that reads many documents or pages in a single research pass. `Freemium` `Web` `iOS` `Android`
 - **[Manus](https://manus.im/)** — General agent that carries a research task through to a finished deliverable. `Freemium` `Web`
+- **[Orkas](https://orkas.ai/agents/deep-researcher/)** — Compares web sources and supplied materials in its DeepResearcher mode and returns a cited report with conflicting evidence and open questions. `Freemium` `Open Source` `Windows` `macOS`
 - **[STORM](https://storm.genie.stanford.edu/)** — Stanford research prototype that drafts a Wikipedia-style article from cited sources. `Free` `Web`
 
 ## Academic search engines
