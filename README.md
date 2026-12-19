@@ -110,6 +110,7 @@ Getting through a PDF faster without losing what it actually said.
 - **[Anara](https://anara.com/)** — Workspace for reading sources and asking questions that answer from the text itself. `Freemium` `Web`
 - **[AskYourPDF](https://askyourpdf.com/)** — Uploads a document and answers questions against it with page references. `Freemium` `Web` `API`
 - **[ChatDOC](https://chatdoc.com/)** — Document reader that anchors every answer to the passage it came from. `Freemium` `Web`
+- **[Cotton](https://www.heycotton.app/for/academic-researchers)** — Chrome extension that explains dense passages in place, answers PDF questions with page references, and saves quotes with their source. `Freemium` `Browser Extension`
 - **[Explainpaper](https://www.explainpaper.com/)** — Highlight a confusing passage in a paper and get it explained in plainer terms. `Freemium` `Web`
 - **[Gemini Notebook](https://notebook.google/)** — Grounds every answer in the sources you upload, and refuses to go beyond them. `Freemium` `Web` `iOS` `Android`
 - **[Humata](https://www.humata.ai/)** — Question answering across a folder of documents rather than one file at a time. `Freemium` `Web`
