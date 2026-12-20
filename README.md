@@ -152,6 +152,7 @@ Where findings accumulate between reading sessions.
 - **[Heptabase](https://heptabase.com/)** — Whiteboard-first notes for laying out an argument spatially while you build it. `Paid` `Web` `Windows` `macOS` `Linux` `iOS`
 - **[Logseq](https://logseq.com/)** — Open-source outliner that stores notes as local Markdown files with backlinks. `Open Source` `Windows` `macOS` `Linux` `iOS` `Android`
 - **[Mem](https://get.mem.ai/)** — Notes that self-organise, with retrieval doing the work instead of folders. `Freemium` `Web` `macOS` `iOS`
+- **[ReMynd](https://remyndai.com/)** — macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. `Freemium` `macOS`
 - **[Obsidian](https://obsidian.md/)** — Local Markdown vault with a graph view and a large community plugin ecosystem. `Freemium` `Windows` `macOS` `Linux` `iOS` `Android`
 - **[Readwise](https://readwise.io/)** — Collects highlights from books, papers, and articles and resurfaces them on a schedule. `Paid` `Web` `iOS` `Android` `Browser Extension`
 - **[Recall](https://www.recall.it/)** — Summarises what you save and links it into a growing personal knowledge graph. `Freemium` `Web` `Browser Extension`
